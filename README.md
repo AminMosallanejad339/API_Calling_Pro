@@ -6,7 +6,7 @@
 
 ---
 
-#### 📂 Repository Structure
+####  Repository Structure
 - **notebooks/** → Jupyter Notebooks for experimentation and learning
 - **scripts/** → Python scripts for production-ready API calls
 - **docs/** → Additional notes, best practices, and cheatsheets
@@ -14,7 +14,7 @@
 
 ---
 
-#### 🚀 API Methods Covered
+####  API Methods Covered
 1. **REST API** → Most common, JSON/XML, simple HTTP requests
 2. **GraphQL API** → Flexible queries, single endpoint
 3. **gRPC** → High-performance, binary, great for microservices
@@ -25,7 +25,7 @@
 
 ---
 
-#### 🔧 Installation
+####  Installation
 ```bash
 git clone https://github.com/your-username/data-engineering-api-calls.git
 cd data-engineering-api-calls
@@ -34,7 +34,7 @@ pip install -r requirements.txt
 
 ------
 
-## 📘 Examples
+##  Examples
 
 ### REST API
 
@@ -74,7 +74,7 @@ print(response.json())
 
 ------
 
-## 📌 Next Steps
+##  Next Steps
 
 - Integrate these API methods into ETL pipelines (Airflow/Prefect).
 - Store API data into **Data Lake (S3, HDFS)** or **Data Warehouse (BigQuery, Snowflake)**.
